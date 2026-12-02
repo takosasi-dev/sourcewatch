@@ -1,6 +1,6 @@
-<img src="extension/icons/128.png" width="96" alt="SourceWatch のアイコン">
-
 # SourceWatch
+
+![SourceWatch の見出しの絵: 変わった行に色の付いた出典の紙と、鳴っている呼び鈴](docs/hero.png)
 
 調査レポートで出典として引いたページを開いたとき、前に見たときから中身が変わったかを知らせる Chrome 拡張です。
 
